@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZelPri Beauty | Sobrancelha, depilação e spa em Toyohashi</title>
+<meta name="description" content="Estética ZelPri Beauty em Higashiiwata, Toyohashi. Sobrancelha, depilação, spa e massagem. Nota 4.8 no Google com 23 avaliações, atendimento elogiado por quem já foi. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+/* Sistema: escala tipográfica 16px × 1.25 */
+--paper: oklch(0.96 0.012 40);
+--paper-soft: oklch(0.925 0.018 38);
+--ink: oklch(0.28 0.02 30);
+--ink-soft: oklch(0.46 0.02 32);
+--rose: oklch(0.42 0.085 12);
+--rose-d: oklch(0.33 0.07 12);
+--gold: oklch(0.62 0.09 70);
+--wa: oklch(0.42 0.12 150);
+--fs-base: 16px;
+--fs-s: calc(var(--fs-base) * 0.8);
+--fs-m: var(--fs-base);
+--fs-l: calc(var(--fs-base) * 1.25);
+--fs-xl: calc(var(--fs-base) * 1.563);
+--fs-2xl: calc(var(--fs-base) * 1.953);
+--fs-3xl: calc(var(--fs-base) * 2.441);
+--fs-hero: clamp(2.2rem, 10.5vw, 3.6rem);
+--radius: 4px;
+--radius-pill: 999px;
+--pad-x: clamp(20px, 5.5vw, 40px);
+--font-display: "Fraunces", serif;
+--font-body: "Archivo", sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:var(--fs-m);line-height:1.8;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.hero{background:var(--rose-d);color:var(--paper)}
+.hero-photo{height:min(38vh,440px);overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 40%;animation:heroIn 1.1s ease-out both}
+@keyframes heroIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:scale(1)}}
+.hero-body{padding:26px var(--pad-x) 38px;max-width:760px}
+.hero-place{font-size:var(--fs-s);letter-spacing:.14em;color:var(--paper-soft);border-left:3px solid var(--gold);padding-left:10px;margin-bottom:18px}
+.hero h1{font-family:var(--font-display);font-weight:700;font-size:var(--fs-hero);line-height:1.2}
+.hero h1 .shop-name{display:block;font-size:.52em;font-weight:600;margin-top:14px;color:oklch(0.87 0.03 45)}
+.hero-sub{margin-top:14px;font-size:var(--fs-m);color:oklch(0.9 0.012 40);max-width:34em}
+.hero-fact{margin-top:16px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.hero-fact .stars{color:var(--gold);font-size:var(--fs-l);letter-spacing:.18em}
+.hero-fact .score{font-family:var(--font-display);font-size:var(--fs-2xl);font-weight:700}
+.hero-fact .score-note{font-size:var(--fs-s);color:var(--paper-soft)}
+.hero-cta{margin-top:22px;display:flex;flex-direction:column;gap:12px;max-width:420px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 22px;border-radius:var(--radius-pill);font-weight:700;font-size:var(--fs-m);text-decoration:none;text-align:center;transition:transform.18s ease,background-color.18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(1px)}
+.btn-wa{background:var(--wa);color:oklch(0.99 0 0)}
+.btn-ghost{background:transparent;color:var(--paper);border:1.5px solid oklch(0.78 0.02 40)}
+.btn-ghost small{font-weight:500;font-size:var(--fs-s)}
+
+section{padding:64px var(--pad-x);max-width:860px;margin:0 auto}
+.sec-head{margin-bottom:30px}
+.sec-head h2{font-family:var(--font-display);font-weight:700;font-size:var(--fs-2xl);line-height:1.35;color:var(--rose-d)}
+.sec-head p{margin-top:10px;color:var(--ink-soft);max-width:36em}
+
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery figure{overflow:hidden;border-radius:var(--radius)}
+.gallery img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;transition:transform.35s ease}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery .wide{grid-column:1 / -1}
+.gallery .wide img{aspect-ratio:4/3}
+
+.care-list{border-top:1.5px solid var(--rose)}
+.care-item{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;padding:26px 2px;border-bottom:1px solid oklch(0.87 0.016 40)}
+.care-item .num{font-family:var(--font-display);font-size:var(--fs-xl);font-weight:700;color:var(--gold);line-height:1.3}
+.care-item h3{font-family:var(--font-display);font-size:var(--fs-l);font-weight:600;color:var(--rose-d);line-height:1.45}
+.care-item p{grid-column:2;color:var(--ink-soft);max-width:38em}
+
+.info-list{display:grid;border-top:1.5px solid var(--rose)}
+.info-row{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:16px 2px;border-bottom:1px solid oklch(0.87 0.016 40)}
+.info-row dt{font-weight:700;color:var(--rose-d)}
+.info-row dd{color:var(--ink)}
+.info-row a{text-decoration:none;font-weight:700;background-image:linear-gradient(currentColor,currentColor);background-size:0% 1.5px;background-repeat:no-repeat;background-position:left bottom;transition:background-size.25s ease}
+.info-row a:hover{background-size:100% 1.5px}
+
+.closing{background:var(--rose-d);color:var(--paper);max-width:none;padding:0}
+.closing-body{padding:52px var(--pad-x) 60px;max-width:860px;margin:0 auto}
+.closing-body h2{font-family:var(--font-display);font-size:var(--fs-2xl);font-weight:700;line-height:1.4}
+.closing-body p{margin-top:14px;color:oklch(0.9 0.012 40);max-width:36em}
+.closing-cta{margin-top:28px;display:flex;flex-direction:column;gap:12px;max-width:420px}
+
+footer{padding:30px var(--pad-x) 40px;text-align:center;font-size:var(--fs-s);color:var(--ink-soft);line-height:2}
+footer .credit{border-top:1px solid oklch(0.87 0.016 40);padding-top:20px}
+
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+<div class="hero-photo">
+<img src="fotos/lic-RbIcMsh0NSk.jpg" alt="Foto ilustrativa: cliente recebendo um tratamento facial" fetchpriority="high">
+</div>
+<div class="hero-body">
+<p class="hero-place">Toyohashi · Higashiiwata</p>
+<h1>Sobrancelha, depilação e spa em Toyohashi<span class="shop-name">Estética ZelPri Beauty</span></h1>
+<p class="hero-sub">Um espaço simples e bem cuidado, do jeito que as clientes descrevem nas avaliações: atendimento atencioso e preço que cabe no bolso.</p>
+<div class="hero-fact">
+<span class="stars" aria-hidden="true">★★★★★</span>
+<span class="score">4.8</span>
+<span class="score-note">no Google, com 23 avaliações</span>
+</div>
+<div class="hero-cta">
+<a class="btn btn-wa" href="https://wa.me/819054532553">Agendar pelo WhatsApp</a>
+<a class="btn btn-ghost" href="tel:09054532553">Ligar <small>090-5453-2553</small></a>
+</div>
+</div>
+</header>
+
+<!-- SERVIÇOS -->
+<section>
+<div class="sec-head">
+<h2>O que tem por lá</h2>
+<p>Os serviços da ZelPri Beauty, como estão cadastrados por ela.</p>
+</div>
+<div class="care-list">
+<div class="care-item">
+<span class="num">1</span>
+<h3>Sobrancelha</h3>
+<p>O brow bar é um dos carros-chefes da casa: design e cuidado com a sobrancelha pra valorizar o rosto.</p>
+</div>
+<div class="care-item">
+<span class="num">2</span>
+<h3>Depilação</h3>
+<p>Remoção de pelos com o cuidado que a pele brasileira pede, sem pressa e sem machucar.</p>
+</div>
+<div class="care-item">
+<span class="num">3</span>
+<h3>Spa e massagem</h3>
+<p>Massagem e drenagem linfática pra relaxar, desinchar e sair de lá renovada.</p>
+</div>
+<div class="care-item">
+<span class="num">4</span>
+<h3>Um pit stop brasileiro em Toyohashi</h3>
+<p>A ZelPri também é ponto de venda do Açaí Motion na cidade. Passou pra se cuidar, já garante o açaí.</p>
+</div>
+</div>
+</section>
+
+<!-- GALERIA -->
+<section>
+<div class="sec-head">
+<h2>Clima do atendimento</h2>
+<p>As fotos abaixo são ilustrativas, dos tipos de atendimento da casa. Na página oficial, entram as fotos reais dela.</p>
+</div>
+<div class="gallery">
+<figure><img src="fotos/lic-cowLgyb63c4.jpg" alt="Foto ilustrativa: close de rosto de cliente durante atendimento de estética" loading="lazy"></figure>
+<figure><img src="fotos/lic-Xxs9WvkUPLo.jpg" alt="Foto ilustrativa: aplicação de creme facial com pincel" loading="lazy"></figure>
+<figure><img src="fotos/lic-szpFxaqS658.jpg" alt="Foto ilustrativa: depilação a laser em perna" loading="lazy"></figure>
+<figure><img src="fotos/lic-2OVrIfOXDDY.jpg" alt="Foto ilustrativa: máscara facial sendo aplicada" loading="lazy"></figure>
+<figure class="wide"><img src="fotos/lic-SMwCQZWayj0.jpg" alt="Foto ilustrativa: massagem com pedras quentes em mesa de spa" loading="lazy"></figure>
+<figure><img src="fotos/lic-Y1JKxNFwZx4.jpg" alt="Foto ilustrativa: massagem nas costas em spa" loading="lazy"></figure>
+<figure><img src="fotos/lic-yBLLzNcA6GU.jpg" alt="Foto ilustrativa: massagem nas pernas sobre toalha" loading="lazy"></figure>
+</div>
+</section>
+
+<!-- INFO -->
+<section>
+<div class="sec-head">
+<h2>Informações</h2>
+</div>
+<dl class="info-list">
+<div class="info-row"><dt>Endereço</dt><dd>Aichi, Toyohashi, Higashiiwata 4-9-6 (〒440-0033)</dd></div>
+<div class="info-row"><dt>Horário</dt><dd>Segunda a sexta, 9h às 22h · Sábado, 9h às 17h · Domingo fechado</dd></div>
+<div class="info-row"><dt>WhatsApp</dt><dd><a href="https://wa.me/819054532553">090-5453-2553</a></dd></div>
+<div class="info-row"><dt>Valores</dt><dd>Passados pelo WhatsApp, conforme o serviço. Quem avalia no Google destaca que os preços são acessíveis.</dd></div>
+</dl>
+</section>
+
+<!-- FECHAMENTO -->
+<div class="closing">
+<div class="closing-body">
+<h2>Se cuidar não precisa ser caro nem longe.</h2>
+<p>Chama no WhatsApp, pergunta o valor do que você quer fazer e marca sua hora.</p>
+<div class="closing-cta">
+<a class="btn btn-wa" href="https://wa.me/819054532553">Agendar pelo WhatsApp</a>
+<a class="btn btn-ghost" href="tel:09054532553">Ligar <small>090-5453-2553</small></a>
+</div>
+</div>
+</div>
+
+<footer>
+<div class="credit">
+Todas as fotos desta amostra são imagens ilustrativas (Unsplash), porque o salão não publica fotos abertas dos atendimentos. Na página oficial, serão trocadas pelas fotos reais dela.<br>
+Esta página é uma amostra feita pela SatoTech.
+</div>
+</footer>
+
+</body>
+</html>
